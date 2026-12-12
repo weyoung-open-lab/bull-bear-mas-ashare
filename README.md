@@ -2,7 +2,9 @@
 
 Code and experimental artefacts for the paper:
 
-> **BBAQ-MAS: Target-Asymmetric Multi-Specialist Learning for Risk-Aware Cross-Sectional Stock Ranking**
+> [**BBAQ-MAS: a target-asymmetric multi-specialist model for robust tabular ranking**](https://doi.org/10.1007/s44443-026-01425-8) · Journal of King Saud University Computer and Information Sciences (2026)
+
+The licensed A-share panel and certain intermediate artefacts are required for full reproduction. This repository provides model definitions, experiment scripts, selected results, and figure-generation materials for inspection and partial reproduction.
 
 The project studies daily cross-sectional ranking in Chinese A-share markets. BBAQ-MAS separates the task into deterministic specialist learners: an **Alpha specialist** for five-day relative return, a **Bear specialist** for entry-based downside path risk, a **Reversal specialist** for short-horizon mean reversion, and a deterministic **Regime Controller** that adjusts specialist weights. A separate portfolio-level exposure controller improves risk control without changing the stock ranking.
 
